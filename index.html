@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>فواتيري — فواتير وعملاء وحساب المديونيات</title>
+<meta name="description" content="برنامج عربي بسيط لإصدار الفواتير ومتابعة مديونيات العملاء، يشتغل من المتصفح على الموبايل وبدون إنترنت.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">ف</span>
+    <div>
+      <strong id="shopName">فواتيري</strong>
+      <small id="shopSub">فواتير وعملاء</small>
+    </div>
+  </div>
+  <button id="trialBadge" class="badge" type="button" hidden></button>
+</header>
+<main id="view" class="view"></main>
+<nav class="tabbar" id="tabbar">
+  <button data-tab="home" type="button"><span>🏠</span>الرئيسية</button>
+  <button data-tab="customers" type="button"><span>👥</span>العملاء</button>
+  <button data-tab="new" type="button"><span>🧾</span>فاتورة</button>
+  <button data-tab="invoices" type="button"><span>📄</span>الفواتير</button>
+  <button data-tab="debts" type="button"><span>💰</span>المديونيات</button>
+  <button data-tab="reports" type="button"><span>📊</span>التقارير</button>
+  <button data-tab="settings" type="button"><span>⚙️</span>الإعدادات</button>
+</nav>
+<div id="modalRoot"></div>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
